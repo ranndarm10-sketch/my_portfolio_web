@@ -96,7 +96,7 @@ class HeroSection extends StatelessWidget {
                   const SizedBox(height: 18),
                   // Name
                   Text(
-                    'BO CHHORANNDORN',
+                    'BO CHHORANNDARM',
                     style: nameStyle,
                     textAlign: heroTextAlign,
                   ),

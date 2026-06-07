@@ -326,11 +326,11 @@ class _DirectContactCard extends StatelessWidget {
                   icon: FontAwesomeIcons.linkedin,
                   label: 'LinkedIn',
                   onTap: () => onOpen(
-                      'https://www.linkedin.com/in/bo-chhoranndorn-32402b35a/')),
+                      'https://www.linkedin.com/in/rann-darm-a33834414/')),
               _Social(
                   icon: FontAwesomeIcons.github,
                   label: 'GitHub',
-                  onTap: () => onOpen('https://github.com/Chhoranndorn')),
+                  onTap: () => onOpen('https://github.com/ranndarm10-sketch')),
             ],
           ),
           const SizedBox(height: 18),
